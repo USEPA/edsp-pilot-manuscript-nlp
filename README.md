@@ -1,3 +1,5 @@
+DEPRECATED - This repository has been archived and is no longer maintained. The code is provided for historical reference and may contain unpatched or unknown vulnerabilities. It should not be used in production systems.
+
 # EDSP Pilot Manuscript NLP
 
 This repo contains NLP modeling code outlined in the following manuscript: 
